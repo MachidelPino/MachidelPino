@@ -1,0 +1,26 @@
+# Hola, soy Marcos
+
+Estudio Licenciatura en Ciencias de la Computación en la Universidad de Buenos Aires.
+
+Actualmente estoy enfocándome en:
+- C, memoria, punteros y assembler inicial.
+- Algoritmos y estructuras de datos.
+- Programación funcional y fundamentos de lenguajes.
+- Desarrollo web básico con HTML y CSS.
+
+Estoy ordenando este GitHub para documentar mejor mi aprendizaje y construir proyectos presentables.
+
+<!--
+**MachidelPino/MachidelPino** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+
+Here are some ideas to get you started:
+
+- 🔭 I’m currently working on ...
+- 🌱 I’m currently learning ...
+- 👯 I’m looking to collaborate on ...
+- 🤔 I’m looking for help with ...
+- 💬 Ask me about ...
+- 📫 How to reach me: ...
+- 😄 Pronouns: ...
+- ⚡ Fun fact: ...
+-->
